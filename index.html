@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>动物塑性格测试 - 发现你的动物属性</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 首页 -->
+    <div id="home-page" class="page active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">🐾 动物塑性格测试</h1>
+                <p class="hero-subtitle">通过12道趣味问题，发现你的动物属性</p>
+                <p class="hero-description">每个人都有独特的性格特质，就像不同的动物一样。<br>快来测测你是哪种动物吧！</p>
+                <button class="start-btn" onclick="startTest()">开始测试</button>
+            </div>
+            <div class="animal-icons">
+                <span class="float-icon" style="animation-delay: 0s;">🐱</span>
+                <span class="float-icon" style="animation-delay: 0.5s;">🐶</span>
+                <span class="float-icon" style="animation-delay: 1s;">🦊</span>
+                <span class="float-icon" style="animation-delay: 1.5s;">🐰</span>
+                <span class="float-icon" style="animation-delay: 2s;">🐻</span>
+                <span class="float-icon" style="animation-delay: 2.5s;">🦁</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 测试页面 -->
+    <div id="test-page" class="page">
+        <div class="test-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress"></div>
+            </div>
+            <div class="question-counter">
+                <span id="current-question">1</span> / <span id="total-questions">12</span>
+            </div>
+            
+            <div class="question-card">
+                <h2 class="question-text" id="question-text"></h2>
+                <div class="options" id="options"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 结果页面 -->
+    <div id="result-page" class="page">
+        <div class="result-container">
+            <h2 class="result-title">测试结果</h2>
+            <div class="result-card">
+                <div class="result-animal" id="result-animal"></div>
+                <h3 class="result-name" id="result-name"></h3>
+                <p class="result-description" id="result-description"></p>
+                <div class="result-traits">
+                    <h4>性格特点：</h4>
+                    <ul id="result-traits-list"></ul>
+                </div>
+                <div class="result-advice">
+                    <h4>建议：</h4>
+                    <p id="result-advice-text"></p>
+                </div>
+            </div>
+            <button class="restart-btn" onclick="restartTest()">重新测试</button>
+            <button class="share-btn" onclick="shareResult()">分享结果</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
